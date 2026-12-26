@@ -28,8 +28,8 @@ const ContactInfo = () => {
               <i className="fas fa-fax"></i>
             </div>
             <h5>WebSite Company</h5>
-            <a href="https://profile-forme.surge.sh/" target="_blank" rel="noreferrer">
-              https://profile-forme.surge.sh/
+            <a href="https://codewebkhongkho.com/" target="_blank" rel="noreferrer">
+              https://codewebkhongkho.com/
             </a>
           </div>
         </div>
